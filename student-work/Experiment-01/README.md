@@ -1,5 +1,3 @@
-
-
 \# Experiment 1: Git Essentials
 
 
@@ -51,6 +49,22 @@ To understand and perform basic Git operations such as repository creation, conf
 \## Result
 
 Successfully performed the basic Git operations and understood the GitHub workflow.
+
+
+
+\## Feature Update
+
+
+
+This update is performed using a separate Git branch.
+
+
+
+\*\*Branch Name:\*\* feature-update
+
+
+
+\*\*Purpose:\*\* To demonstrate the branching and version control process in Git.
 
 
 
